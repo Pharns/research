@@ -2,7 +2,7 @@ site_name: Pharns Genece — Notes from the Field
 site_url: https://research.pharns.com/
 site_author: Pharns Genece
 site_description: What I have learned and am still learning in cybersecurity — research, notes, and lessons shared to help others in the field.
-copyright: © 2026 Pharns Genece
+copyright: '© 2026 Pharns Genece · <a href="https://aamcyber.com/">AAM Cyber</a> · <a href="https://research.pharns.com/">Notes</a> · <a href="https://portfolio.pharns.com/">Portfolio</a> · <a href="https://portfolio.pharns.com/contact/">Contact</a>'
 
 theme:
   name: material
