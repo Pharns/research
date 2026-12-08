@@ -32,6 +32,10 @@ theme:
     - content.code.copy
 
 plugins:
+  # Self-host Google Fonts and other external assets (no visitor requests to Google).
+  # Downloads are kept in privacy-cache/ and committed, so builds don't refetch.
+  - privacy:
+      cache_dir: privacy-cache
   - search
   - blog:
       # Off while the Notebook is hidden (see exclude_docs below), so the
